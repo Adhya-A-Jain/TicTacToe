@@ -1,0 +1,100 @@
+/* Full page styling */
+body {
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+
+/* Game container with glass effect */
+.game {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  width: 320px;
+}
+
+/* Heading style */
+h1 {
+  color: black;
+  margin-bottom: 20px;
+  font-size: 2.2rem;
+}
+
+/* Status message */
+.status {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #dd0a0a;
+  margin-bottom: 15px;
+}
+
+/* Board layout */
+.board-row {
+  display: flex;
+  justify-content: center;
+}
+
+/* Squares (cells) */
+.square {
+  width: 80px;
+  height: 80px;
+  background: rgba(255, 255, 255, 0.25);
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  font-size: 2rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 5px;
+  border-radius: 15px;
+  color: #100c0c;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.square:hover {
+  background: rgba(255, 255, 255, 0.35);
+  transform: scale(1.05);
+}
+
+/* Reset button */
+.reset-btn {
+  background: #ff758c;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 25px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+
+.reset-btn:hover {
+  background: linear-gradient(135deg, #ff7eb3, #ff758c);
+  transform: scale(1.05);
+}
+body {
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #a1c4fd, #c2e9fb);
+  background-size: 400% 400%;
+  animation: gradient 12s ease infinite;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+
+@keyframes gradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
